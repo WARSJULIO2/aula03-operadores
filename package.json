@@ -1,0 +1,24 @@
+{
+  "name": "aula03-operadores",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WARSJULIO2/aula03-operadores.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/WARSJULIO2/aula03-operadores/issues"
+  },
+  "homepage": "https://github.com/WARSJULIO2/aula03-operadores#readme",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3"
+  }
+}
